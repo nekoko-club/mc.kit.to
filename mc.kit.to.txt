@@ -1,0 +1,7 @@
+■ 2026-11-30
+アカウント: buchikichi
+・開始
+npx wrangler pages project create mc-kit-to
+
+起動確認
+npx wrangler pages dev ./pages
